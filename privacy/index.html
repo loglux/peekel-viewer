@@ -25,12 +25,14 @@ turn off at any time, and which never hold your books, the words you read or the
 
 <h2>What the app keeps, on your device only</h2>
 <ul>
-  <li>The books you add (copied into the app's own storage), their covers, where you are in each book, your bookmarks and settings.</li>
+  <li>The books you add (copied into the app's own storage), their covers, where you are in each book, your settings, and your
+    marks: bookmarks, highlights, notes and the parts of pages you marked.</li>
   <li>The network sources you add (a shared folder, WebDAV, a catalogue): their addresses and user names, and passwords, which are
     sealed with the Android keystore of your device.</li>
+  <li>If you turn on the sync of marks: the address of your WebDAV folder, its user name, and its password, sealed the same way.</li>
 </ul>
 <p>None of this is sent to us. If Android's own backup of apps is on for your device, Android may keep the library (where you are
-in each book), the settings and the sources in your Google account, as it does for other apps; the books themselves are left out,
+in each book), your marks, the settings and the sources in your Google account, as it does for other apps; the books themselves are left out,
 and a password sealed by the keystore cannot be opened on another device. Removing the app removes all of it from the device.</p>
 
 <h2>What goes over the network, and only when you ask</h2>
@@ -38,6 +40,11 @@ and a password sealed by the keystore cannot be opened on another device. Removi
   <li><strong>The sources you open</strong>: the app connects to the catalogue, shared folder or WebDAV server you chose (or one of
     the catalogues it comes with: Project Gutenberg, Wikisource, ManyBooks, and ImWerden if you add it) to list and download books.
     Those servers see what any visit sees (your address, what is asked for) and follow their own policies.</li>
+  <li><strong>The sync of marks</strong>, if you turn it on (Settings, "Sync of marks"; off from the start): your marks (bookmarks,
+    highlights, notes, with the words you marked) are written to and read from the WebDAV folder you gave (your own Nextcloud,
+    ownCloud or NAS, for example), under a name made from the book's contents, so that the same book on your other devices finds
+    them. They go only to that server, never to us; that server keeps them under its own terms, and they stay there when you turn
+    the sync off.</li>
   <li><strong>Finding shared folders</strong>: "Find in the network" asks the devices of your home network, and only those, which of
     them share folders.</li>
   <li><strong>Uploading from a browser</strong>: while that screen is open, the app listens in your home network for a browser that
@@ -67,8 +74,8 @@ time.</p>
   <li>what Firebase gathers for every app: when the app was first opened, how long it is used, its version, the device's model,
     Android version, language and country, and an identifier of this installation of the app (not of you, not the advertising id).</li>
 </ul>
-<p><strong>Never sent</strong>: the titles, authors or files of your books, their text, the words you look up, the addresses, user
-names or passwords of your sources. The app does not use the advertising id, and nothing is used for adverts. Google processes this
+<p><strong>Never sent</strong> (in the statistics and crash reports): the titles, authors or files of your books, their text, your
+marks, the words you look up, the addresses, user names or passwords of your sources or of your sync folder. The app does not use the advertising id, and nothing is used for adverts. Google processes this
 data for us under its own terms (<a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>).</p>
 
 <h2>Other apps</h2>
@@ -84,7 +91,7 @@ internet (the sources above, and the statistics).</p>
 
 <h2>Changes and contact</h2>
 <p>A change to this policy is published here with its date. Questions: <a href="mailto:contact@loglux.uk">contact@loglux.uk</a>.</p>
-<p>Last changed: 1 December 2026.</p>
+<p>Last changed: 2 December 2026.</p>
 </article>
 
 <footer><a href="../">Peekel</a> · contact@loglux.uk</footer>
