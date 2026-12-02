@@ -41,10 +41,16 @@ and a password sealed by the keystore cannot be opened on another device. Removi
     the catalogues it comes with: Project Gutenberg, Wikisource, ManyBooks, and ImWerden if you add it) to list and download books.
     Those servers see what any visit sees (your address, what is asked for) and follow their own policies.</li>
   <li><strong>The sync of marks</strong>, if you turn it on (Settings, "Sync of marks"; off from the start): your marks (bookmarks,
-    highlights, notes, with the words you marked) are written to and read from the WebDAV folder you gave (your own Nextcloud,
-    ownCloud or NAS, for example), under a name made from the book's contents, so that the same book on your other devices finds
-    them. They go only to that server, never to us; that server keeps them under its own terms, and they stay there when you turn
-    the sync off.</li>
+    highlights, notes, with the words you marked) and where you left each book are written to and read from the place you chose,
+    under a name made from the book's contents, so that the same book on your other devices finds them:
+    <ul>
+      <li><strong>your Google Drive</strong>: the app asks Google for its own hidden folder on your Drive (the
+        <code>drive.appdata</code> permission), which only Peekel sees; it gets no access to your other files. Google keeps the
+        sign-in; the app keeps no password. Google keeps the marks under its own terms, as with your other files there.</li>
+      <li>or <strong>a WebDAV folder</strong> you gave (your own Nextcloud, ownCloud or NAS, for example); that server keeps them
+        under its own terms.</li>
+    </ul>
+    They go only there, never to us, and stay there when you turn the sync off.</li>
   <li><strong>Finding shared folders</strong>: "Find in the network" asks the devices of your home network, and only those, which of
     them share folders.</li>
   <li><strong>Uploading from a browser</strong>: while that screen is open, the app listens in your home network for a browser that
@@ -91,7 +97,7 @@ internet (the sources above, and the statistics).</p>
 
 <h2>Changes and contact</h2>
 <p>A change to this policy is published here with its date. Questions: <a href="mailto:contact@loglux.uk">contact@loglux.uk</a>.</p>
-<p>Last changed: 2 December 2026.</p>
+<p>Last changed: 2 December 2026 (the sync with Google Drive).</p>
 </article>
 
 <footer><a href="../">Peekel</a> · contact@loglux.uk</footer>
