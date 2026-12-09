@@ -19,85 +19,69 @@
 </header>
 
 <article>
-<p><strong>Peekel</strong> is a book reader for Android. This policy says what it does with your data. In short: <strong>your books
-and settings stay on your device.</strong> The app sends anonymous statistics of its use and reports of its crashes, which you can
-turn off at any time, and which never hold your books, the words you read or the addresses of your servers.</p>
-
+<p><strong>Peekel</strong> is a book reader for Android. This policy says what it does with your data. In short: <strong>your books and settings stay on your device.</strong> The app sends anonymous statistics of its use and reports of its crashes, which you can turn off at any time, and which never hold your books, the words you read or the addresses of your servers.</p>
 <h2>What the app keeps, on your device only</h2>
 <ul>
-  <li>The books you add (copied into the app's own storage), their covers, where you are in each book, your settings, and your
-    marks: bookmarks, highlights, notes and the parts of pages you marked.</li>
-  <li>The network sources you add (a shared folder, WebDAV, a catalogue): their addresses and user names, and passwords, which are
-    sealed with the Android keystore of your device.</li>
-  <li>If you turn on the sync of marks: the address of your WebDAV folder, its user name, and its password, sealed the same way.</li>
-</ul>
-<p>None of this is sent to us. If Android's own backup of apps is on for your device, Android may keep the library (where you are
-in each book), your marks, the settings and the sources in your Google account, as it does for other apps; the books themselves are left out,
-and a password sealed by the keystore cannot be opened on another device. Removing the app removes all of it from the device.</p>
-
+<li>The books you add (copied into the app's own storage), their covers, where you are in each book, your settings, and your marks: bookmarks, highlights, notes and the parts of pages you marked.
+</li>
+<li>Your shelves (their names and which books are on them), the titles and authors you gave books by hand, and the books you marked "Not on Google Drive".
+</li>
+<li>The network sources you add (a shared folder, WebDAV, a catalogue): their addresses and user names, and passwords, which are sealed with the Android keystore of your device.
+</li>
+<li>If you turn on the sync of marks: the address of your WebDAV folder, its user name, and its password, sealed the same way.
+</li></ul>
+<p>None of this is sent to us. If Android's own backup of apps is on for your device, Android may keep the library (where you are in each book), your marks, the settings and the sources in your Google account, as it does for other apps; the books themselves are left out, and a password sealed by the keystore cannot be opened on another device. Removing the app removes all of it from the device.</p>
 <h2>What goes over the network, and only when you ask</h2>
 <ul>
-  <li><strong>The sources you open</strong>: the app connects to the catalogue, shared folder or WebDAV server you chose (or one of
-    the catalogues it comes with: Project Gutenberg, Wikisource, ManyBooks, and ImWerden if you add it) to list and download books.
-    Those servers see what any visit sees (your address, what is asked for) and follow their own policies.</li>
-  <li><strong>The sync of marks</strong>, if you turn it on (Settings, "Sync of marks"; off from the start): your marks (bookmarks,
-    highlights, notes, with the words you marked) and where you left each book are written to and read from the place you chose,
-    under a name made from the book's contents, so that the same book on your other devices finds them:
-    <ul>
-      <li><strong>your Google Drive</strong>: the app asks Google for its own hidden folder on your Drive (the
-        <code>drive.appdata</code> permission), which only Peekel sees; it gets no access to your other files. Google keeps the
-        sign-in; the app keeps no password. Google keeps the marks under its own terms, as with your other files there.</li>
-      <li>or <strong>a WebDAV folder</strong> you gave (your own Nextcloud, ownCloud or NAS, for example); that server keeps them
-        under its own terms.</li>
-    </ul>
-    They go only there, never to us, and stay there when you turn the sync off.</li>
-  <li><strong>Finding shared folders</strong>: "Find in the network" asks the devices of your home network, and only those, which of
-    them share folders.</li>
-  <li><strong>Uploading from a browser</strong>: while that screen is open, the app listens in your home network for a browser that
-    knows the code shown on the screen, and takes the books it sends.</li>
-</ul>
-
+<li><strong>The sources you open</strong>: the app connects to the catalogue, shared folder or WebDAV server you chose (or one of the catalogues it comes with: Project Gutenberg, Wikisource, ManyBooks, and ImWerden if you add it) to list and download books. Those servers see what any visit sees (your address, what is asked for) and follow their own policies.
+</li>
+<li><strong>The sync</strong>, if you turn it on (Settings, "Sync"; off from the start). What you choose of these is written to and read from the place you chose, so that your other devices find it: your marks (bookmarks, highlights, notes, with the words you marked) and where you left each book, under a name made from the book's contents; your shelves; the titles and authors you gave books by hand; the catalogues you added (their names and addresses, never a user name or a password); and which books are marked "Not on Google Drive". The place is:
+<ul>
+<li><strong>your Google Drive</strong>: the app asks Google for its own hidden folder on your Drive (the <code>drive.appdata</code> permission), which only Peekel sees. Google keeps the sign-in; the app keeps no password. Google keeps these files under its own terms, as with your other files there.
+</li>
+<li>or <strong>a WebDAV folder</strong> you gave (your own Nextcloud, ownCloud or NAS, for example); that server keeps them under its own terms.
+</li></ul>
+<p>They go only there, never to us, and stay there when you turn the sync off.</p>
+</li>
+<li><strong>Your books on your Google Drive</strong>, if you turn on "Books" in Sync (off from the start; only with Google Drive): the books of your library are copied into a folder of your Drive you can see, <code>Peekel/Books</code>, so that your other devices can download them; a book marked "Not on Google Drive" is not sent. For this the app asks Google for the <code>drive.file</code> permission: it sees and changes only the files it put there itself, never the rest of your Drive. Before a book is sent, the app asks Google how much room your Drive has left (its size and how much is used), to tell you when a book does not fit; it keeps no copy of that. With "Only over Wi-Fi" (on from the start) books are sent and downloaded only over Wi-Fi.
+</li>
+<li><strong>Finding shared folders</strong>: "Find in the network" asks the devices of your home network, and only those, which of them share folders.
+</li>
+<li><strong>Uploading from a browser</strong>: while that screen is open, the app listens in your home network for a browser that knows the code shown on the screen, and takes the books it sends.
+</li></ul>
 <h2>Statistics and crash reports, and how to turn them off</h2>
-<p>They are on from the start. To turn them off, open Settings, "Privacy", and turn off "Send anonymous statistics": the app sends
-one last note that they were turned off, with nothing else in it, and from then on nothing is sent.</p>
-<p>In the European Economic Area (the countries of the EU, Iceland, Liechtenstein and Norway) they are off until you agree: the
-library asks once, "Send" or "Don't send", and nothing is sent before you answer. The app tells your country from your SIM card,
-or, without one, from your device's language and region setting; it is not sent. You can change your answer in Settings at any
-time.</p>
+<p>They are on from the start. To turn them off, open Settings, "Privacy", and turn off "Send anonymous statistics": the app sends one last note that they were turned off, with nothing else in it, and from then on nothing is sent.</p>
+<p>In the European Economic Area (the countries of the EU, Iceland, Liechtenstein and Norway) they are off until you agree: the library asks once, "Send" or "Don't send", and nothing is sent before you answer. The app tells your country from your SIM card, or, without one, from your device's language and region setting; it is not sent. You can change your answer in Settings at any time.</p>
 <p>While they are on, the app uses Google's Firebase Analytics and Firebase Crashlytics to send:</p>
 <ul>
-  <li>which formats are opened, how long the first page took and how long the book is (in rough steps, not exact numbers), and
-    whether a book could not be opened (its format only);</li>
-  <li>how books are added (from files, a folder, another app, a browser, the network) and how many (in rough steps);</li>
-  <li>which kind of network source is added (a catalogue, WebDAV, a shared folder), and whether it was found or typed;</li>
-  <li>which settings are turned on or off;</li>
-  <li>which parts of the reader are used (the contents, bookmarks, search, zoom, a word looked up), never what was searched or
-    looked up;</li>
-  <li>how long a book is read at a time and how many pages are turned (in rough steps), the look of the page (day, sepia, night),
-    and whether a book was read to its end;</li>
-  <li>about how many books the library holds (in rough steps);</li>
-  <li>reports of crashes and of errors of the reading code, with the app's state at the time (never the book);</li>
-  <li>what Firebase gathers for every app: when the app was first opened, how long it is used, its version, the device's model,
-    Android version, language and country, and an identifier of this installation of the app (not of you, not the advertising id).</li>
-</ul>
-<p><strong>Never sent</strong> (in the statistics and crash reports): the titles, authors or files of your books, their text, your
-marks, the words you look up, the addresses, user names or passwords of your sources or of your sync folder. The app does not use the advertising id, and nothing is used for adverts. Google processes this
-data for us under its own terms (<a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>).</p>
-
+<li>which formats are opened, how long the first page took and how long the book is (in rough steps, not exact numbers), and whether a book could not be opened (its format only);
+</li>
+<li>how books are added (from files, a folder, another app, a browser, the network) and how many (in rough steps);
+</li>
+<li>which kind of network source is added (a catalogue, WebDAV, a shared folder), and whether it was found or typed;
+</li>
+<li>which settings are turned on or off;
+</li>
+<li>which parts of the reader are used (the contents, bookmarks, search, zoom, a word looked up), never what was searched or looked up;
+</li>
+<li>how long a book is read at a time and how many pages are turned (in rough steps), the look of the page (day, sepia, night), and whether a book was read to its end;
+</li>
+<li>about how many books the library holds (in rough steps);
+</li>
+<li>reports of crashes and of errors of the reading code, with the app's state at the time (never the book);
+</li>
+<li>what Firebase gathers for every app: when the app was first opened, how long it is used, its version, the device's model, Android version, language and country, and an identifier of this installation of the app (not of you, not the advertising id).
+</li></ul>
+<p><strong>Never sent</strong> (in the statistics and crash reports): the titles, authors or files of your books, their text, your marks, the words you look up, the addresses, user names or passwords of your sources or of your sync folder. The app does not use the advertising id, and nothing is used for adverts. Google processes this data for us under its own terms (firebase.google.com/support/privacy). Turning the switch off stops the sending.</p>
 <h2>Other apps</h2>
-<p>A word you look up, or a request you send, goes to the app you choose on your device (a translator, a dictionary, an assistant),
-through Android's own sharing. What that app does with it is under its own policy.</p>
-
+<p>A word you look up, or a request you send, goes to the app you choose on your device (a translator, a dictionary, an assistant), through Android's own sharing. What that app does with it is under its own policy.</p>
 <h2>What the app does not do</h2>
-<p>No account, no adverts, no advertising id, no data sold. No statistics once you turn them off. The app's permissions are for the
-internet (the sources above, and the statistics).</p>
-
+<p>No account, no adverts, no advertising id, no data sold. No statistics once you turn them off. The app's permissions are for the internet (the sources above, and the statistics).</p>
 <h2>Children</h2>
 <p>The app is not aimed at children.</p>
-
 <h2>Changes and contact</h2>
 <p>A change to this policy is published here with its date. Questions: <a href="mailto:contact@loglux.uk">contact@loglux.uk</a>.</p>
-<p>Last changed: 2 December 2026 (the sync with Google Drive).</p>
+<p>Last changed: 9 December 2026 (shelves, titles, catalogues and the books themselves on your Google Drive).</p>
 </article>
 
 <footer><a href="../">Peekel</a> · contact@loglux.uk</footer>
